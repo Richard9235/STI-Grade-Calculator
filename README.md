@@ -1,4 +1,46 @@
-# Getting Started with Create React App
+# 🎓 STI Grade Calculator
+
+A modern, user-friendly web application designed specifically for STI College students to calculate their course grades and General Weighted Average (GWA) based on the official STI grading system and scholarship eligibility criteria.
+
+## ✨ Features
+
+### 📊 Course Grade Calculator
+- Calculate your final course grade based on:
+  - **Prelim** (20%)
+  - **Midterm** (20%)
+  - **Prefinals** (20%)
+  - **Finals** (40%)
+- Automatically converts percentage grades to STI's grade point system (1.00 - 5.00)
+- Save calculated courses with units for GWA computation
+
+### 📈 GWA Calculator
+- Compute your General Weighted Average using the official STI formula:
+  - GWA = Σ(Course Grade × Units) / Σ(Units)
+- Add multiple courses manually or from calculated course grades
+- Excludes non-credit courses (like NSTP) as per STI handbook
+
+### 🏆 Automatic Scholarship Eligibility Check
+The calculator automatically checks if you qualify for:
+
+**President's Honors List**
+- GWA 1.00 - 1.10: **100% tuition discount**
+- GWA 1.11 - 1.30: **50% tuition discount**
+- GWA 1.31 - 1.50: **25% tuition discount**
+- Requirements: No grades below 2.00
+
+**Dean's Honor List**
+- GWA ≤ 1.50
+- Requirements: No grades below 2.25
+- Benefits: Certificate of Recognition & Academic Distinction
+
+## 🎨 Design Features
+- Modern, responsive UI with gradient themes
+- Clean and intuitive interface
+- Real-time calculations
+- Visual feedback for scholarship eligibility
+- Mobile-friendly design
+
+## 🚀 Getting Started
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
